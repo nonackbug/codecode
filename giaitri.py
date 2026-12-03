@@ -17,6 +17,6 @@ t = int(input())
 for _ in range(t):
     n = int(input())
     if is_prime(n):
-        print("YES")
+        print("co")
     else:
-        print("NO")
+        print("khong")
