@@ -19,4 +19,4 @@ for _ in range(t):
     if is_prime(n):
         print("co")
     else:
-        print("khong")
+        print("no phay")
